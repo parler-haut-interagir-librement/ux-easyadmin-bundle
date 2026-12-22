@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=886c867679d8ffd0444a78bacfe338c90c0a11bd0028f051c1f9f3f3de11d3f0 -->
+<!-- phil-dev source-sha256=e53e33f1f95cb19d6d15b8f8d5370f776db79248421d41d0c0b877089fc42e34 -->
 # phil/ux-easyadmin-bundle
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/ux-easyadmin-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/ux-easyadmin-bundle)
 
 **L'administration EasyAdmin aux couleurs de PHIL UX, en clair et en sombre, sans restyler EasyAdmin.**
 
@@ -58,7 +60,7 @@ valeur dans sa propre feuille de style, écrite hors de toute couche :
 ## Prérequis
 
 PHP 8.5 ou plus récent ; EasyAdmin 5.11.2 ; AssetMapper, la configuration, l'injection de dépendances et le noyau HTTP
-de Symfony 8.2 ; phil/ux-css 0.5 ou plus récent.
+de Symfony 8.2.2 ; phil/ux-css 0.5 ou plus récent.
 
 ## Contribuer
 

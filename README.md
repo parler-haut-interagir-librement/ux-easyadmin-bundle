@@ -1,5 +1,7 @@
 # phil/ux-easyadmin-bundle
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/ux-easyadmin-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/ux-easyadmin-bundle)
+
 **The EasyAdmin back-office in the colours of PHIL UX, light and dark, without restyling EasyAdmin.**
 
 Sites built on PHIL bundles use EasyAdmin as their back-office. phil/ux-easyadmin-bundle gives that back-office the
@@ -54,7 +56,7 @@ stylesheet, written outside any layer:
 
 ## Requirements
 
-PHP 8.5 or later; EasyAdmin 5.11.2; Symfony 8.2's AssetMapper, configuration, dependency injection and HTTP kernel;
+PHP 8.5 or later; EasyAdmin 5.11.2; Symfony 8.2.2's AssetMapper, configuration, dependency injection and HTTP kernel;
 phil/ux-css 0.5 or later.
 
 ## Contributing

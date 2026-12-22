@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=c9388e37abac692c47a9faa77b1a594718c9aa5f090c676ffb5506ae597196c0 -->
+<!-- phil-dev source-sha256=80b5be81dc5a4b939e5b583dd468754255da6fda896d7fa336628a6352fef727 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/ux-easyadmin-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.5-alpha - 2026-12-22
+
+### Modifié
+
+- `assets/styles/phil-ux-easyadmin.css` : refaite sur les jetons de `phil/ux-css` 0.8, dont toutes les teintes ont les
+  tons `15` et `99`. L'apparence ne change pas.
 
 ## 0.1.4-alpha - 2026-12-16
 
