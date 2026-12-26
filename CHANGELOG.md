@@ -6,6 +6,12 @@ All notable changes to `phil/ux-easyadmin-bundle` will be documented in this fil
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.6-alpha - 2026-12-26
+
+### Changed
+
+- `assets/styles/phil-ux-easyadmin.css`: rebuilt on the tokens of `phil/ux-css` 0.9. The look does not change.
+
 ## 0.1.5-alpha - 2026-12-22
 
 ### Changed
